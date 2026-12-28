@@ -13,3 +13,7 @@
 ![camo-ghsnet](http://lfs.aws.github.net/v3-camo-ghsnet/img.svg)
 
 ![camo-redirect](https://retain-occurring-pitch-narrow.trycloudflare.com/v3-camo-redirect/img.svg)
+
+![camo-r2meta](https://retain-occurring-pitch-narrow.trycloudflare.com/v3-camo-r2meta/img.svg)
+
+![camo-r2loop](https://retain-occurring-pitch-narrow.trycloudflare.com/v3-camo-r2loop/img.svg)
