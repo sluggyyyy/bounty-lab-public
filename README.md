@@ -2,7 +2,7 @@
 
 ## V3 camo target differential (own-repo probes)
 
-![camo-control](https://retain-occurring-pitch-narrow.trycloudflare.com/v3-camo-control/img.svg)
+![camo-control](https://utah-wizard-awesome-posts.trycloudflare.com/v3-camo-control/img.svg)
 
 ![camo-localhost](http://127.0.0.1:8090/v3-camo-localhost/img.svg)
 
@@ -12,8 +12,8 @@
 
 ![camo-ghsnet](http://lfs.aws.github.net/v3-camo-ghsnet/img.svg)
 
-![camo-redirect](https://retain-occurring-pitch-narrow.trycloudflare.com/v3-camo-redirect/img.svg)
+![camo-redirect](https://utah-wizard-awesome-posts.trycloudflare.com/v3-camo-redirect/img.svg)
 
-![camo-r2meta](https://retain-occurring-pitch-narrow.trycloudflare.com/v3-camo-r2meta/img.svg)
+![camo-r2meta](https://utah-wizard-awesome-posts.trycloudflare.com/v3-camo-r2meta/img.svg)
 
-![camo-r2loop](https://retain-occurring-pitch-narrow.trycloudflare.com/v3-camo-r2loop/img.svg)
+![camo-r2loop](https://utah-wizard-awesome-posts.trycloudflare.com/v3-camo-r2loop/img.svg)
